@@ -54,7 +54,7 @@ trading_bot/
 ### 1. Clone Repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/binance-trading-bot.git
+git clone https://github.com/ay3shaa/binance-trading-bot.git
 cd binance-trading-bot
 ```
 
